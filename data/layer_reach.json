@@ -1,0 +1,7 @@
+{
+  "reach": {
+    "surface": ["surface"],
+    "mid": ["surface", "mid"],
+    "bottom": ["mid", "bottom"]
+  }
+}

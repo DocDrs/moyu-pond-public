@@ -1,0 +1,1363 @@
+{
+  "species": [
+    {
+      "id": "koi",
+      "terrain_navigation": {"juvenile_depth": 0.18, "adult_depth": 0.55, "long_fin_extra": 0.12},
+      "title": "锦鲤",
+      "render": {
+        "morphology": "fish"
+      },
+      "layer": "mid",
+      "diets": [
+        "omnivore"
+      ],
+      "traits": [
+        "schooling"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 1.0,
+        "shyness": 0.4,
+        "school_size": 6
+      },
+      "gene_template": [
+        "base_color",
+        "pattern",
+        "distribution",
+        "tail_fin",
+        "build"
+      ],
+      "base_price": 50,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.33,
+          "adult": 0.66
+        },
+        "base_rate_per_hour": 0.005
+      },
+      "products": [
+        {
+          "item": "koi_roe",
+          "period_hours": 72,
+          "condition": "bred_once"
+        }
+      ],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      }
+    },
+    {
+      "id": "goldfish",
+      "terrain_navigation": {"juvenile_depth": 0.16, "adult_depth": 0.48, "long_fin_extra": 0.12},
+      "title": "金鱼",
+      "render": {
+        "morphology": "fish",
+        "shape": {
+          "bodyLen": 0.65,
+          "bodyH": 1.65,
+          "headW": 1.12,
+          "tailW": 0.75,
+          "tailFin": 1.55,
+          "fin": 1.1,
+          "twins": true
+        },
+        "motion": {
+          "tail_swing": 0.18,
+          "wave_frequency": 0.85,
+          "wave_amplitude": 0.72,
+          "fin_softness": 0.32
+        }
+      },
+      "layer": "surface",
+      "diets": [
+        "omnivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.8,
+        "shyness": 0.3,
+        "school_size": 4
+      },
+      "gene_template": [
+        "base_color",
+        "tail_fin"
+      ],
+      "base_price": 20,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.4,
+          "adult": 0.75
+        },
+        "base_rate_per_hour": 0.006
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond"
+      ],
+      "unlock": {
+        "type": "codex",
+        "from": "start"
+      }
+    },
+    {
+      "id": "tetra",
+      "terrain_navigation": {"juvenile_depth": 0.08, "adult_depth": 0.2, "long_fin_extra": 0.0},
+      "title": "灯鱼",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#9aaea5",
+        "shape": {
+          "bodyLen": 0.4,
+          "bodyH": 0.65,
+          "tailFin": 0.8,
+          "fin": 0.7
+        },
+        "skin": {
+          "stripe_color": "#68cfcf",
+          "stripe_width": 0.06,
+          "scale_opacity": 0.05
+        },
+        "motion": {
+          "tail_swing": 0.23,
+          "wave_frequency": 1.45,
+          "wave_amplitude": 0.58,
+          "fin_rate": 2.2,
+          "fin_softness": 0.06
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "omnivore"
+      ],
+      "traits": [
+        "schooling",
+        "shy"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 1.2,
+        "shyness": 0.7,
+        "school_size": 8
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "base_price": 15,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.005
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "codex",
+        "from": "start"
+      }
+    },
+    {
+      "id": "crab",
+      "terrain_navigation": {"juvenile_depth": 0.01, "adult_depth": 0.01, "long_fin_extra": 0.0},
+      "title": "螃蟹",
+      "layer": "bottom",
+      "diets": [
+        "detritivore"
+      ],
+      "traits": [
+        "cleaner"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.35,
+        "shyness": 0.6,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color",
+        "claw_type"
+      ],
+      "base_price": 25,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [
+        {
+          "item": "crab_shell",
+          "period_hours": 120,
+          "condition": "grown"
+        }
+      ],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ,
+        "stream_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "crab",
+        "size": 1.0,
+        "body_color": "#6f7d5a",
+        "body_scale": [
+          1.0,
+          1.0
+        ],
+        "leg_length": 1.0,
+        "leg_width": 1.0,
+        "claw_size": 1.0
+      }
+    },
+    {
+      "id": "snail",
+      "terrain_navigation": {"juvenile_depth": 0.01, "adult_depth": 0.01, "long_fin_extra": 0.0},
+      "title": "螺",
+      "layer": "bottom",
+      "diets": [
+        "herbivore"
+      ],
+      "traits": [
+        "cleaner",
+        "algaeeater"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.2,
+        "shyness": 0.8,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color"
+      ],
+      "base_price": 10,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ,
+        "stream_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "snail",
+        "size": 1.0,
+        "body_color": "#6f7d5a",
+        "shell_texture": "snail_shell",
+        "shell_span": 48.0,
+        "shell_attachment": [
+          128,
+          128
+        ],
+        "foot_attachment": [
+          84,
+          128
+        ],
+        "foot_span": [
+          70,
+          74
+        ],
+        "shell_turn_limit": 0.45
+      }
+    },
+    {
+      "id": "bitterling",
+      "terrain_navigation": {"juvenile_depth": 0.08, "adult_depth": 0.24, "long_fin_extra": 0.0},
+      "title": "云石鳑鲏",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#a5b4a3",
+        "shape": {
+          "bodyLen": 0.56,
+          "bodyH": 0.9,
+          "headW": 0.82,
+          "tailW": 0.7,
+          "tailFin": 0.75,
+          "fin": 0.7
+        },
+        "skin": {
+          "stripe_color": "#647c83",
+          "stripe_width": 0.03
+        },
+        "motion": {
+          "wave_frequency": 1.2,
+          "wave_amplitude": 0.6,
+          "fin_rate": 2.0,
+          "fin_softness": 0.08
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "omnivore"
+      ],
+      "traits": [
+        "shy"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.9,
+        "shyness": 0.6,
+        "school_size": 3
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "base_price": 80,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.006
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "stream_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "codex",
+        "from": "start"
+      }
+    },
+    {
+      "id": "panther_crab",
+      "title": "豹点蟹",
+      "layer": "bottom",
+      "diets": [
+        "detritivore"
+      ],
+      "traits": [
+        "cleaner"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.3,
+        "shyness": 0.6,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color",
+        "claw_type"
+      ],
+      "base_price": 80,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [
+        {
+          "item": "crab_shell",
+          "period_hours": 120,
+          "condition": "grown"
+        }
+      ],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "crab",
+        "size": 1.05,
+        "body_color": "#c69b55",
+        "body_scale": [
+          1.12,
+          1.03
+        ],
+        "leg_length": 1.1,
+        "leg_width": 0.83,
+        "claw_size": 0.9,
+        "crab_pattern": 1
+      },
+      "description": "暖黄豹点甲壳，宽甲长足，缓缓横行。"
+    },
+    {
+      "id": "micro_crab",
+      "title": "泰国微型蟹",
+      "layer": "bottom",
+      "diets": [
+        "detritivore"
+      ],
+      "traits": [
+        "cleaner"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.22,
+        "shyness": 0.6,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color",
+        "claw_type"
+      ],
+      "base_price": 50,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [
+        {
+          "item": "crab_shell",
+          "period_hours": 120,
+          "condition": "grown"
+        }
+      ],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "crab",
+        "size": 0.72,
+        "body_color": "#b5b9aa",
+        "body_scale": [
+          0.73,
+          0.78
+        ],
+        "leg_length": 1.32,
+        "leg_width": 0.38,
+        "claw_size": 0.43
+      },
+      "description": "小巧浅色圆甲，细长步足和一对小钳。"
+    },
+    {
+      "id": "ramshorn_snail",
+      "title": "扁卷螺",
+      "layer": "bottom",
+      "diets": [
+        "herbivore"
+      ],
+      "traits": [
+        "cleaner",
+        "algaeeater"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.17,
+        "shyness": 0.8,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color"
+      ],
+      "base_price": 18,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "snail",
+        "size": 0.84,
+        "body_color": "#ae6550",
+        "shell_texture": "snail_ramshorn_shell",
+        "shell_span": 46.0
+      },
+      "description": "红褐色扁盘螺壳，卷纹向中央收拢。"
+    },
+    {
+      "id": "trumpet_snail",
+      "title": "马来螺",
+      "layer": "bottom",
+      "diets": [
+        "herbivore"
+      ],
+      "traits": [
+        "cleaner",
+        "algaeeater"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.13,
+        "shyness": 0.8,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color"
+      ],
+      "base_price": 22,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "snail",
+        "size": 0.94,
+        "body_color": "#9c8760",
+        "shell_texture": "snail_trumpet_shell",
+        "shell_span": 60.0,
+        "shell_attachment": [
+          201,
+          128
+        ],
+        "foot_attachment": [
+          105,
+          128
+        ],
+        "foot_span": [
+          32,
+          38
+        ],
+        "aperture_body": true,
+        "shell_turn_limit": 0.16
+      },
+      "description": "黄褐色细长尖塔壳，步调更慢。"
+    },
+    {
+      "id": "betta",
+      "title": "泰国斗鱼",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#6a8498",
+        "shape": {
+          "bodyLen": 0.58,
+          "bodyH": 1.05,
+          "headW": 0.95,
+          "tailW": 0.68,
+          "tailFin": 1.8,
+          "tail_roundness": 0.95,
+          "fin": 1.15,
+          "tail_spread": 1.15,
+          "pectoral_bw": 0.22
+        },
+        "skin": {
+          "fin_color": "#4b809b",
+          "fin_opacity": 0.85,
+          "scale_opacity": 0.07
+        },
+        "motion": {
+          "wave_amplitude": 0.55,
+          "fin_rate": 2.4,
+          "fin_softness": 0.5,
+          "wave_frequency": 0.7,
+          "tail_swing": 0.14,
+          "fin_sweep": 0.18
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "carnivore"
+      ],
+      "traits": [
+        "predator"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.7,
+        "shyness": 0.3,
+        "school_size": 1
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "base_price": 100,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.33,
+          "adult": 0.66
+        },
+        "base_rate_per_hour": 0.005
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "stream_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "description": "好斗的独居鱼，鳍色艳丽。开启生态捕食挑战后，它会捕食塘里的鱼苗。"
+    },
+    {
+      "id": "snakehead",
+      "title": "乌鳢",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#424c43",
+        "shape": {
+          "bodyLen": 1.18,
+          "bodyH": 0.58,
+          "headW": 1.35,
+          "tailW": 0.78,
+          "tailFin": 0.65,
+          "tail_roundness": 0.9,
+          "fin": 0.85
+        },
+        "skin": {
+          "mottle_color": "#252f28",
+          "mottle_opacity": 0.55,
+          "scale_opacity": 0.06
+        },
+        "motion": {
+          "fin_rate": 1.2,
+          "wave_amplitude": 0.62,
+          "tail_swing": 0.18,
+          "fin_softness": 0.18,
+          "wave_frequency": 0.8,
+          "wave_length": 1.2,
+          "fin_sweep": 0.07
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "carnivore"
+      ],
+      "traits": [
+        "predator"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.8,
+        "shyness": 0.4,
+        "school_size": 1
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "base_price": 150,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.3,
+          "adult": 0.6
+        },
+        "base_rate_per_hour": 0.006
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "description": "体色乌黑的伏击型猎手，独居且行动迅猛。开启生态捕食挑战后，塘里的鱼苗要小心了。"
+    },
+    {
+      "id": "perch",
+      "title": "淡水鲈鱼",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#a2aaa0",
+        "shape": {
+          "bodyLen": 0.92,
+          "bodyH": 0.87,
+          "headW": 1.1,
+          "tailW": 0.7,
+          "tailFin": 0.85,
+          "fin": 0.9
+        },
+        "skin": {
+          "mottle_color": "#596456",
+          "mottle_opacity": 0.38
+        },
+        "motion": {
+          "tail_swing": 0.24,
+          "wave_frequency": 1.05,
+          "fin_sweep": 0.13,
+          "wave_amplitude": 0.8,
+          "fin_softness": 0.14
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "carnivore"
+      ],
+      "traits": [
+        "predator"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.75,
+        "shyness": 0.5,
+        "school_size": 1
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "base_price": 120,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.33,
+          "adult": 0.66
+        },
+        "base_rate_per_hour": 0.005
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "stream_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "description": "银灰带斑的巡游型猎手，性情比乌鳢温和些。开启生态捕食挑战后同样会盯上鱼苗。"
+    },
+    {
+      "id": "yellow_catfish",
+      "title": "黄颡鱼",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#b69b51",
+        "shape": {
+          "bodyLen": 0.78,
+          "bodyH": 0.9,
+          "headW": 1.5,
+          "tailW": 0.62,
+          "tailFin": 0.9,
+          "fin": 1.0,
+          "barbels": 4,
+          "pectoral_bw": 0.22
+        },
+        "skin": {
+          "mottle_color": "#655334",
+          "mottle_opacity": 0.32,
+          "scale_opacity": 0.0
+        },
+        "motion": {
+          "barbel_sway": 0.1,
+          "wave_amplitude": 0.65,
+          "fin_rate": 1.35,
+          "fin_softness": 0.2,
+          "wave_frequency": 0.8,
+          "tail_swing": 0.17,
+          "fin_sweep": 0.1
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "omnivore",
+        "carnivore"
+      ],
+      "traits": [
+        "predator"
+      ],
+      "activity": "nocturnal",
+      "behavior": {
+        "speed": 0.6,
+        "shyness": 0.6,
+        "school_size": 1
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "base_price": 90,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.004167
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "description": "黄褐背鳍带刺的小型猎手，荤素来者不拒。开启生态捕食挑战后偶尔也会偷袭鱼苗。"
+    },
+    {
+      "id": "cherry_shrimp",
+      "terrain_navigation": {"juvenile_depth": 0.02, "adult_depth": 0.06, "long_fin_extra": 0.0},
+      "title": "樱花虾",
+      "layer": "bottom",
+      "diets": [
+        "omnivore",
+        "detritivore"
+      ],
+      "traits": [
+        "cleaner"
+      ],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.26,
+        "shyness": 0.8,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color"
+      ],
+      "base_price": 35,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "shrimp",
+        "size": 0.78,
+        "body_color": "#e06c55e6"
+      },
+      "description": "半透红色甲壳、分节腹部与细长触须；停下觅食，受惊卷腹后退。"
+    },
+    {
+      "id": "river_mussel",
+      "title": "河蚌",
+      "layer": "bottom",
+      "diets": [
+        "herbivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.0,
+        "shyness": 0.85,
+        "school_size": 1
+      },
+      "gene_template": [
+        "shell_color"
+      ],
+      "base_price": 38,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.45,
+          "adult": 0.8
+        },
+        "base_rate_per_hour": 0.004762
+      },
+      "products": [],
+      "habitats": [
+        "garden_pond",
+        "reed_pond",
+        "rock_pool",
+        "lotus_pond",
+        "bamboo_pond",
+        "autumn_pond",
+        "mud_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "render": {
+        "morphology": "mussel",
+        "size": 0.95,
+        "body_color": "#746c4f"
+      },
+      "description": "橄榄褐色双壳与细密生长纹；静栖、小幅开合，受惊闭壳。"
+    },
+{
+      "id": "clownfish",
+      "title": "小丑鱼",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#e2703a",
+        "shape": {
+          "bodyLen": 0.5,
+          "bodyH": 0.95,
+          "headW": 0.95,
+          "tailW": 0.72,
+          "tailFin": 0.7,
+          "fin": 0.75
+        },
+        "skin": {
+          "stripe_color": "#f4f1e6",
+          "stripe_width": 0.06,
+          "scale_opacity": 0.06
+        },
+        "motion": {
+          "wave_frequency": 1.15,
+          "wave_amplitude": 0.62,
+          "fin_rate": 2.1,
+          "fin_softness": 0.12
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "omnivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.85,
+        "shyness": 0.4,
+        "school_size": 3
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "sterile": true,
+      "base_price": 120,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.00463
+      },
+      "products": [],
+      "habitats": [
+        "sea_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "description": "橙身白纹，栖于海葵之间；海水塘的招牌收藏，不可繁殖。"
+    },
+{
+      "id": "blue_damselfish",
+      "title": "蓝魔",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#3f7fd6",
+        "shape": {
+          "bodyLen": 0.42,
+          "bodyH": 0.7,
+          "tailW": 0.68,
+          "tailFin": 0.6,
+          "fin": 0.65
+        },
+        "skin": {
+          "stripe_color": "#9fc4f0",
+          "stripe_width": 0.06,
+          "scale_opacity": 0.06
+        },
+        "motion": {
+          "wave_frequency": 1.5,
+          "wave_amplitude": 0.55,
+          "fin_rate": 2.4,
+          "fin_softness": 0.08
+        }
+      },
+      "layer": "surface",
+      "diets": [
+        "omnivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 1.15,
+        "shyness": 0.35,
+        "school_size": 6
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "sterile": true,
+      "base_price": 40,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.00463
+      },
+      "products": [],
+      "habitats": [
+        "sea_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "description": "通体亮蓝的小型雀鲷，爱在上水层游窜；不可繁殖。"
+    },
+{
+      "id": "yellow_tang",
+      "title": "黄吊",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#f2c230",
+        "shape": {
+          "bodyLen": 0.55,
+          "bodyH": 1.25,
+          "headW": 0.9,
+          "tailW": 0.6,
+          "tailFin": 0.7,
+          "fin": 0.9
+        },
+        "skin": {
+          "stripe_color": "#f8e8a8",
+          "stripe_width": 0.06,
+          "scale_opacity": 0.06
+        },
+        "motion": {
+          "wave_frequency": 1.0,
+          "wave_amplitude": 0.6,
+          "fin_rate": 1.9,
+          "fin_softness": 0.15
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "herbivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.8,
+        "shyness": 0.45,
+        "school_size": 2
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "sterile": true,
+      "base_price": 260,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.00463
+      },
+      "products": [],
+      "habitats": [
+        "sea_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "description": "高身明黄的吊类，啃食藻类；海水塘高价收藏，不可繁殖。"
+    },
+{
+      "id": "neon_damselfish",
+      "title": "青魔",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#2ec4b6",
+        "shape": {
+          "bodyLen": 0.4,
+          "bodyH": 0.68,
+          "tailW": 0.66,
+          "tailFin": 0.58,
+          "fin": 0.62
+        },
+        "skin": {
+          "stripe_color": "#b7f0ea",
+          "stripe_width": 0.06,
+          "scale_opacity": 0.06
+        },
+        "motion": {
+          "wave_frequency": 1.55,
+          "wave_amplitude": 0.52,
+          "fin_rate": 2.5,
+          "fin_softness": 0.07
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "omnivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 1.2,
+        "shyness": 0.5,
+        "school_size": 6
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "sterile": true,
+      "base_price": 150,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.00463
+      },
+      "products": [],
+      "habitats": [
+        "sea_pond"
+      ],
+      "unlock": {
+        "type": "codex",
+        "from": "start"
+      },
+      "description": "青绿荧光的小雀鲷，只有潮水会把它送进海水塘；到访独占，不可繁殖。"
+    },
+{
+      "id": "butterflyfish",
+      "title": "蝶鱼",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#e8c86a",
+        "shape": {
+          "bodyLen": 0.52,
+          "bodyH": 1.2,
+          "headW": 0.88,
+          "tailW": 0.55,
+          "tailFin": 0.65,
+          "fin": 0.85
+        },
+        "skin": {
+          "stripe_color": "#3b352b",
+          "stripe_width": 0.06,
+          "scale_opacity": 0.06
+        },
+        "motion": {
+          "wave_frequency": 0.95,
+          "wave_amplitude": 0.58,
+          "fin_rate": 1.8,
+          "fin_softness": 0.14
+        }
+      },
+      "layer": "mid",
+      "diets": [
+        "carnivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.75,
+        "shyness": 0.55,
+        "school_size": 2
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "sterile": true,
+      "base_price": 280,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.00463
+      },
+      "products": [],
+      "habitats": [
+        "sea_pond"
+      ],
+      "unlock": {
+        "type": "codex",
+        "from": "start"
+      },
+      "description": "高身侧扁、一道黑纹过眼；罕见的到访贵客，不可繁殖。"
+    },
+{
+      "id": "shrimpgoby",
+      "title": "虾虎鱼",
+      "render": {
+        "morphology": "fish",
+        "body_color": "#b8a888",
+        "shape": {
+          "bodyLen": 0.6,
+          "bodyH": 0.75,
+          "headW": 1.15,
+          "tailW": 0.6,
+          "tailFin": 0.55,
+          "fin": 0.7
+        },
+        "skin": {
+          "stripe_color": "#5c5240",
+          "stripe_width": 0.06,
+          "scale_opacity": 0.06
+        },
+        "motion": {
+          "wave_frequency": 0.85,
+          "wave_amplitude": 0.5,
+          "fin_rate": 1.6,
+          "fin_softness": 0.16
+        }
+      },
+      "layer": "bottom",
+      "diets": [
+        "carnivore"
+      ],
+      "traits": [],
+      "activity": "diurnal",
+      "behavior": {
+        "speed": 0.5,
+        "shyness": 0.65,
+        "school_size": 1
+      },
+      "gene_template": [
+        "base_color",
+        "pattern"
+      ],
+      "sterile": true,
+      "base_price": 90,
+      "growth": {
+        "stage_thresholds": {
+          "juvenile": 0.35,
+          "adult": 0.7
+        },
+        "base_rate_per_hour": 0.00463
+      },
+      "products": [],
+      "habitats": [
+        "sea_pond"
+      ],
+      "unlock": {
+        "type": "codex",
+        "from": "start"
+      },
+      "description": "伏在潮池沙底的虎鱼，粒状斑纹与圆钝大头；野钓独占，不可繁殖。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "_note": "商店只供应明确基因的基础品系幼苗。genotype 只写非野生型座，其余按物种模板补全；全部为纯合亲本，不抽取隐藏稀有基因。售卖仍遵守 species.unlock，钓获和到访独占种不会因本表而上架。",
+  "strains": [
+    {"id":"koi_red","species_id":"koi","title":"绯鲤","default":true,"genotype":{},"description":"绯红底色、普通尾的基础锦鲤。","breeding_hint":"纯合绯鲤；同系配对稳定延续绯色，杂交可重新组合底色与鳍型。"},
+    {"id":"koi_white","species_id":"koi","title":"白底锦鲤","genotype":{"base_color":["col_kohaku","col_kohaku"]},"description":"没有斑块的白底基础品系。","breeding_hint":"白底纯合；与红白品系配对可保留白底并引入绯块。"},
+    {"id":"koi_kohaku","species_id":"koi","title":"红白锦鲤","genotype":{"base_color":["col_kohaku","col_kohaku"],"pattern":["pat_kohaku","pat_kohaku"]},"description":"白底绯块的基础红白品系。","breeding_hint":"白底、绯块均为纯合；与长尾品系杂交可组合花色与鳍型。"},
+    {"id":"koi_gold","species_id":"koi","title":"黄金锦鲤","genotype":{"base_color":["col_yamabuki","col_yamabuki"]},"description":"金黄渐变、普通尾的基础品系。","breeding_hint":"黄金底色纯合；可与红白或长尾亲本配对，选择并保留后代组合。"},
+    {"id":"koi_longfin","species_id":"koi","title":"长尾绯鲤","genotype":{"tail_fin":["tail_long","tail_long"]},"description":"绯红底色与舒展长尾的基础品系。","breeding_hint":"长尾纯合；与黄金或红白品系配对，引入长尾而不保证稀有突变。"},
+    {"id":"crab_green","species_id":"crab","title":"苍绿螃蟹","default":true,"genotype":{},"description":"苍绿壳、普通钳的基础螃蟹。","breeding_hint":"基础壳色和钳型纯合；可与琥珀壳同种亲本配对。"},
+    {"id":"crab_amber","species_id":"crab","title":"琥珀螃蟹","genotype":{"shell_color":["shell_amber","shell_amber"]},"description":"琥珀壳、普通钳的基础螃蟹。","breeding_hint":"琥珀壳纯合；雪壳、扇钳等稀有性状需从后代中培育。"},
+    {"id":"snail_green","species_id":"snail","title":"苍绿螺","default":true,"genotype":{},"description":"苍绿色壳的基础螺。","breeding_hint":"苍绿壳纯合；与琥珀同种亲本配对可观察显隐性传递。"},
+    {"id":"snail_amber","species_id":"snail","title":"琥珀螺","genotype":{"shell_color":["shell_amber","shell_amber"]},"description":"琥珀色壳的基础螺。","breeding_hint":"琥珀壳纯合；雪壳仍需少量突变后再保留与繁殖。"},
+    {"id":"panther_crab_foundation","species_id":"panther_crab","title":"基础豹点蟹","default":true,"genotype":{},"description":"保留物种固有豹点的基础亲本。","breeding_hint":"普通基因纯合；只与豹点蟹同种配对。"},
+    {"id":"micro_crab_foundation","species_id":"micro_crab","title":"基础微型蟹","default":true,"genotype":{},"description":"细小透明的基础微型蟹。","breeding_hint":"普通基因纯合；只与微型蟹同种配对。"},
+    {"id":"ramshorn_snail_foundation","species_id":"ramshorn_snail","title":"基础扁卷螺","default":true,"genotype":{},"description":"扁平卷壳的基础亲本。","breeding_hint":"普通壳色纯合；只与扁卷螺同种配对。"},
+    {"id":"trumpet_snail_foundation","species_id":"trumpet_snail","title":"基础马来螺","default":true,"genotype":{},"description":"细长塔壳的基础亲本。","breeding_hint":"普通壳色纯合；只与马来螺同种配对。"},
+    {"id":"betta_foundation","species_id":"betta","title":"基础泰国斗鱼","default":true,"genotype":{},"description":"保留物种固有色彩与鳍型的基础斗鱼。","breeding_hint":"普通基因纯合；养至成年后与同种亲本配对。"},
+    {"id":"snakehead_foundation","species_id":"snakehead","title":"基础乌鳢","default":true,"genotype":{},"description":"保留物种固有乌黑背色的基础乌鳢。","breeding_hint":"普通基因纯合；养至成年后与同种亲本配对。"},
+    {"id":"perch_foundation","species_id":"perch","title":"基础淡水鲈鱼","default":true,"genotype":{},"description":"保留物种固有银灰斑色的基础鲈鱼。","breeding_hint":"普通基因纯合；养至成年后与同种亲本配对。"},
+    {"id":"yellow_catfish_foundation","species_id":"yellow_catfish","title":"基础黄颡鱼","default":true,"genotype":{},"description":"保留物种固有黄褐色的基础黄颡鱼。","breeding_hint":"普通基因纯合；养至成年后与同种亲本配对。"},
+    {"id":"cherry_shrimp_foundation","species_id":"cherry_shrimp","title":"基础樱花虾","default":true,"genotype":{},"description":"保留物种固有半透明红色的基础虾。","breeding_hint":"普通壳色纯合；只与樱花虾同种配对。"},
+    {"id":"river_mussel_foundation","species_id":"river_mussel","title":"基础河蚌","default":true,"genotype":{},"description":"保留物种固有橄榄褐壳色的基础河蚌。","breeding_hint":"普通壳色纯合；只与河蚌同种配对。"},
+    {"id":"clownfish_collection","species_id":"clownfish","title":"小丑鱼","default":true,"genotype":{},"description":"海水塘活体收藏，保留物种固有橙白花色。","breeding_hint":"收藏陈列种，不可繁殖。"},
+    {"id":"blue_damselfish_collection","species_id":"blue_damselfish","title":"蓝魔","default":true,"genotype":{},"description":"海水塘活体收藏，保留物种固有亮蓝体色。","breeding_hint":"收藏陈列种，不可繁殖。"},
+    {"id":"yellow_tang_collection","species_id":"yellow_tang","title":"黄吊","default":true,"genotype":{},"description":"海水塘活体收藏，保留物种固有明黄体色。","breeding_hint":"收藏陈列种，不可繁殖。"}
+  ]
+}

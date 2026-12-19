@@ -1,0 +1,697 @@
+{
+  "_note": "后院塘位清单（05 §4.5，轻量版：只有被占/空闲，无位置语义）。初始开放 = unlock.type 为 start 的坑；其余为金币解锁线【待标定】。清单可加，数量不进自检。",
+  "pond_slots": [
+    {
+      "id": "slot_1",
+      "unlock": {
+        "type": "start"
+      }
+    },
+    {
+      "id": "slot_2",
+      "unlock": {
+        "type": "gold",
+        "price": 250
+      }
+    },
+    {
+      "id": "slot_3",
+      "unlock": {
+        "type": "gold",
+        "price": 400
+      }
+    },
+    {
+      "id": "slot_4",
+      "unlock": {
+        "type": "gold",
+        "price": 500
+      }
+    },
+    {
+      "id": "slot_5",
+      "unlock": {
+        "type": "gold",
+        "price": 1000
+      }
+    },
+    {
+      "id": "slot_6",
+      "unlock": {
+        "type": "gold",
+        "price": 1250
+      }
+    },
+    {
+      "id": "slot_7",
+      "unlock": {
+        "type": "gold",
+        "price": 1500
+      }
+    },
+    {
+      "id": "slot_8",
+      "unlock": {
+        "type": "gold",
+        "price": 1750
+      }
+    },
+    {
+      "id": "slot_9",
+      "unlock": {
+        "type": "gold",
+        "price": 2000
+      }
+    },
+    {
+      "id": "slot_10",
+      "unlock": {
+        "type": "gold",
+        "price": 2250
+      }
+    },
+    {
+      "id": "slot_11",
+      "unlock": {
+        "type": "gold",
+        "price": 2500
+      }
+    },
+    {
+      "id": "slot_12",
+      "unlock": {
+        "type": "gold",
+        "price": 2750
+      }
+    },
+    {
+      "id": "slot_13",
+      "unlock": {
+        "type": "gold",
+        "price": 3000
+      }
+    },
+    {
+      "id": "slot_14",
+      "unlock": {
+        "type": "gold",
+        "price": 3250
+      }
+    },
+    {
+      "id": "slot_15",
+      "unlock": {
+        "type": "gold",
+        "price": 3500
+      }
+    },
+    {
+      "id": "slot_16",
+      "unlock": {
+        "type": "gold",
+        "price": 3750
+      }
+    },
+    {
+      "id": "slot_17",
+      "unlock": {
+        "type": "gold",
+        "price": 4000
+      }
+    },
+    {
+      "id": "slot_18",
+      "unlock": {
+        "type": "gold",
+        "price": 4250
+      }
+    },
+    {
+      "id": "slot_19",
+      "unlock": {
+        "type": "gold",
+        "price": 4500
+      }
+    },
+    {
+      "id": "slot_20",
+      "unlock": {
+        "type": "gold",
+        "price": 4750
+      }
+    },
+    {
+      "id": "slot_21",
+      "unlock": {
+        "type": "gold",
+        "price": 5000
+      }
+    },
+    {
+      "id": "slot_22",
+      "unlock": {
+        "type": "gold",
+        "price": 5250
+      }
+    },
+    {
+      "id": "slot_23",
+      "unlock": {
+        "type": "gold",
+        "price": 5500
+      }
+    },
+    {
+      "id": "slot_24",
+      "unlock": {
+        "type": "gold",
+        "price": 5750
+      }
+    },
+    {
+      "id": "slot_25",
+      "unlock": {
+        "type": "gold",
+        "price": 6000
+      }
+    },
+    {
+      "id": "slot_26",
+      "unlock": {
+        "type": "gold",
+        "price": 6250
+      }
+    },
+    {
+      "id": "slot_27",
+      "unlock": {
+        "type": "gold",
+        "price": 6500
+      }
+    },
+    {
+      "id": "slot_28",
+      "unlock": {
+        "type": "gold",
+        "price": 6750
+      }
+    },
+    {
+      "id": "slot_29",
+      "unlock": {
+        "type": "gold",
+        "price": 7000
+      }
+    },
+    {
+      "id": "slot_30",
+      "unlock": {
+        "type": "gold",
+        "price": 7250
+      }
+    },
+    {
+      "id": "slot_31",
+      "unlock": {
+        "type": "gold",
+        "price": 7500
+      }
+    },
+    {
+      "id": "slot_32",
+      "unlock": {
+        "type": "gold",
+        "price": 7750
+      }
+    },
+    {
+      "id": "slot_33",
+      "unlock": {
+        "type": "gold",
+        "price": 8000
+      }
+    },
+    {
+      "id": "slot_34",
+      "unlock": {
+        "type": "gold",
+        "price": 8250
+      }
+    },
+    {
+      "id": "slot_35",
+      "unlock": {
+        "type": "gold",
+        "price": 8500
+      }
+    },
+    {
+      "id": "slot_36",
+      "unlock": {
+        "type": "gold",
+        "price": 8750
+      }
+    },
+    {
+      "id": "slot_37",
+      "unlock": {
+        "type": "gold",
+        "price": 9000
+      }
+    },
+    {
+      "id": "slot_38",
+      "unlock": {
+        "type": "gold",
+        "price": 9250
+      }
+    },
+    {
+      "id": "slot_39",
+      "unlock": {
+        "type": "gold",
+        "price": 9500
+      }
+    },
+    {
+      "id": "slot_40",
+      "unlock": {
+        "type": "gold",
+        "price": 9750
+      }
+    },
+    {
+      "id": "slot_41",
+      "unlock": {
+        "type": "gold",
+        "price": 10000
+      }
+    },
+    {
+      "id": "slot_42",
+      "unlock": {
+        "type": "gold",
+        "price": 10250
+      }
+    },
+    {
+      "id": "slot_43",
+      "unlock": {
+        "type": "gold",
+        "price": 10500
+      }
+    },
+    {
+      "id": "slot_44",
+      "unlock": {
+        "type": "gold",
+        "price": 10750
+      }
+    },
+    {
+      "id": "slot_45",
+      "unlock": {
+        "type": "gold",
+        "price": 11000
+      }
+    },
+    {
+      "id": "slot_46",
+      "unlock": {
+        "type": "gold",
+        "price": 11250
+      }
+    },
+    {
+      "id": "slot_47",
+      "unlock": {
+        "type": "gold",
+        "price": 11500
+      }
+    },
+    {
+      "id": "slot_48",
+      "unlock": {
+        "type": "gold",
+        "price": 11750
+      }
+    },
+    {
+      "id": "slot_49",
+      "unlock": {
+        "type": "gold",
+        "price": 12000
+      }
+    },
+    {
+      "id": "slot_50",
+      "unlock": {
+        "type": "gold",
+        "price": 12250
+      }
+    },
+    {
+      "id": "slot_51",
+      "unlock": {
+        "type": "gold",
+        "price": 12500
+      }
+    },
+    {
+      "id": "slot_52",
+      "unlock": {
+        "type": "gold",
+        "price": 12750
+      }
+    },
+    {
+      "id": "slot_53",
+      "unlock": {
+        "type": "gold",
+        "price": 13000
+      }
+    },
+    {
+      "id": "slot_54",
+      "unlock": {
+        "type": "gold",
+        "price": 13250
+      }
+    },
+    {
+      "id": "slot_55",
+      "unlock": {
+        "type": "gold",
+        "price": 13500
+      }
+    },
+    {
+      "id": "slot_56",
+      "unlock": {
+        "type": "gold",
+        "price": 13750
+      }
+    },
+    {
+      "id": "slot_57",
+      "unlock": {
+        "type": "gold",
+        "price": 14000
+      }
+    },
+    {
+      "id": "slot_58",
+      "unlock": {
+        "type": "gold",
+        "price": 14250
+      }
+    },
+    {
+      "id": "slot_59",
+      "unlock": {
+        "type": "gold",
+        "price": 14500
+      }
+    },
+    {
+      "id": "slot_60",
+      "unlock": {
+        "type": "gold",
+        "price": 14750
+      }
+    },
+    {
+      "id": "slot_61",
+      "unlock": {
+        "type": "gold",
+        "price": 15000
+      }
+    },
+    {
+      "id": "slot_62",
+      "unlock": {
+        "type": "gold",
+        "price": 15250
+      }
+    },
+    {
+      "id": "slot_63",
+      "unlock": {
+        "type": "gold",
+        "price": 15500
+      }
+    },
+    {
+      "id": "slot_64",
+      "unlock": {
+        "type": "gold",
+        "price": 15750
+      }
+    },
+    {
+      "id": "slot_65",
+      "unlock": {
+        "type": "gold",
+        "price": 16000
+      }
+    },
+    {
+      "id": "slot_66",
+      "unlock": {
+        "type": "gold",
+        "price": 16250
+      }
+    },
+    {
+      "id": "slot_67",
+      "unlock": {
+        "type": "gold",
+        "price": 16500
+      }
+    },
+    {
+      "id": "slot_68",
+      "unlock": {
+        "type": "gold",
+        "price": 16750
+      }
+    },
+    {
+      "id": "slot_69",
+      "unlock": {
+        "type": "gold",
+        "price": 17000
+      }
+    },
+    {
+      "id": "slot_70",
+      "unlock": {
+        "type": "gold",
+        "price": 17250
+      }
+    },
+    {
+      "id": "slot_71",
+      "unlock": {
+        "type": "gold",
+        "price": 17500
+      }
+    },
+    {
+      "id": "slot_72",
+      "unlock": {
+        "type": "gold",
+        "price": 17750
+      }
+    },
+    {
+      "id": "slot_73",
+      "unlock": {
+        "type": "gold",
+        "price": 18000
+      }
+    },
+    {
+      "id": "slot_74",
+      "unlock": {
+        "type": "gold",
+        "price": 18250
+      }
+    },
+    {
+      "id": "slot_75",
+      "unlock": {
+        "type": "gold",
+        "price": 18500
+      }
+    },
+    {
+      "id": "slot_76",
+      "unlock": {
+        "type": "gold",
+        "price": 18750
+      }
+    },
+    {
+      "id": "slot_77",
+      "unlock": {
+        "type": "gold",
+        "price": 19000
+      }
+    },
+    {
+      "id": "slot_78",
+      "unlock": {
+        "type": "gold",
+        "price": 19250
+      }
+    },
+    {
+      "id": "slot_79",
+      "unlock": {
+        "type": "gold",
+        "price": 19500
+      }
+    },
+    {
+      "id": "slot_80",
+      "unlock": {
+        "type": "gold",
+        "price": 19750
+      }
+    },
+    {
+      "id": "slot_81",
+      "unlock": {
+        "type": "gold",
+        "price": 20000
+      }
+    },
+    {
+      "id": "slot_82",
+      "unlock": {
+        "type": "gold",
+        "price": 20250
+      }
+    },
+    {
+      "id": "slot_83",
+      "unlock": {
+        "type": "gold",
+        "price": 20500
+      }
+    },
+    {
+      "id": "slot_84",
+      "unlock": {
+        "type": "gold",
+        "price": 20750
+      }
+    },
+    {
+      "id": "slot_85",
+      "unlock": {
+        "type": "gold",
+        "price": 21000
+      }
+    },
+    {
+      "id": "slot_86",
+      "unlock": {
+        "type": "gold",
+        "price": 21250
+      }
+    },
+    {
+      "id": "slot_87",
+      "unlock": {
+        "type": "gold",
+        "price": 21500
+      }
+    },
+    {
+      "id": "slot_88",
+      "unlock": {
+        "type": "gold",
+        "price": 21750
+      }
+    },
+    {
+      "id": "slot_89",
+      "unlock": {
+        "type": "gold",
+        "price": 22000
+      }
+    },
+    {
+      "id": "slot_90",
+      "unlock": {
+        "type": "gold",
+        "price": 22250
+      }
+    },
+    {
+      "id": "slot_91",
+      "unlock": {
+        "type": "gold",
+        "price": 22500
+      }
+    },
+    {
+      "id": "slot_92",
+      "unlock": {
+        "type": "gold",
+        "price": 22750
+      }
+    },
+    {
+      "id": "slot_93",
+      "unlock": {
+        "type": "gold",
+        "price": 23000
+      }
+    },
+    {
+      "id": "slot_94",
+      "unlock": {
+        "type": "gold",
+        "price": 23250
+      }
+    },
+    {
+      "id": "slot_95",
+      "unlock": {
+        "type": "gold",
+        "price": 23500
+      }
+    },
+    {
+      "id": "slot_96",
+      "unlock": {
+        "type": "gold",
+        "price": 23750
+      }
+    },
+    {
+      "id": "slot_97",
+      "unlock": {
+        "type": "gold",
+        "price": 24000
+      }
+    },
+    {
+      "id": "slot_98",
+      "unlock": {
+        "type": "gold",
+        "price": 24250
+      }
+    },
+    {
+      "id": "slot_99",
+      "unlock": {
+        "type": "gold",
+        "price": 24500
+      }
+    }
+  ]
+}

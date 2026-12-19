@@ -1,0 +1,5 @@
+{
+  "combos": [
+    { "id": "tancho", "title": "丹顶", "loci": { "pattern": "pat_sanke", "distribution": "dist_tancho" }, "bonus": 25.0 }
+  ]
+}

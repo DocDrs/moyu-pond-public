@@ -1,0 +1,386 @@
+{
+  "loci": [
+    {
+      "id": "base_color",
+      "title": "底色",
+      "category": "color",
+      "mutation_domain": "color",
+      "mutation_rate": 0.05,
+      "score_weight": 1.0,
+      "wild_type": "col_wild",
+      "alleles": [
+        {
+          "id": "col_wild",
+          "title": "绯鲤",
+          "dominance": 1,
+          "rarity_weight": 100,
+          "render": {
+            "body": "#d6532a",
+            "gradient": {
+              "head": "#b83c25",
+              "tail": "#efa86c",
+              "flank": "#f2cb98"
+            },
+            "net": 0.05,
+            "sheen": 0.15
+          }
+        },
+        {
+          "id": "col_kohaku",
+          "title": "白底",
+          "dominance": 2,
+          "rarity_weight": 30,
+          "render": {
+            "body": "#f6f3ea",
+            "net": 0.055
+          }
+        },
+        {
+          "id": "col_yamabuki",
+          "title": "黄金",
+          "dominance": 3,
+          "rarity_weight": 10,
+          "render": {
+            "body": "#eab842",
+            "gradient": {
+              "head": "#b98529",
+              "tail": "#f3d994",
+              "flank": "#fff0bf"
+            },
+            "net": 0.1,
+            "sheen": 0.3
+          }
+        },
+        {
+          "id": "col_karasu",
+          "title": "乌鲤",
+          "dominance": 4,
+          "rarity_weight": 8,
+          "render": {
+            "body": "#3b352b",
+            "gradient": {
+              "head": "#292e31",
+              "tail": "#8d8878",
+              "flank": "#b6ad92"
+            },
+            "net": 0.075,
+            "sheen": 0.14
+          }
+        },
+        {
+          "id": "col_plat",
+          "title": "银鳞白金",
+          "dominance": 5,
+          "rarity_weight": 4,
+          "render": {
+            "body": "#f4f6f2",
+            "net": 0.055,
+            "sheen": 0.34
+          }
+        },
+        {
+          "id": "col_moonlight",
+          "title": "月白",
+          "dominance": 6,
+          "rarity_weight": 3,
+          "render": {
+            "body": "#dfe7f0",
+            "gradient": {
+              "head": "#c3d2e2",
+              "tail": "#f2f7fb",
+              "flank": "#eef4f9"
+            },
+            "net": 0.04,
+            "sheen": 0.42
+          }
+        }
+      ]
+    },
+    {
+      "id": "pattern",
+      "title": "斑纹图案",
+      "category": "color",
+      "mutation_domain": "color",
+      "mutation_rate": 0.05,
+      "score_weight": 1.2,
+      "wild_type": "pat_none",
+      "alleles": [
+        {
+          "id": "pat_none",
+          "title": "无纹",
+          "dominance": 1,
+          "rarity_weight": 100,
+          "render": {}
+        },
+        {
+          "id": "pat_kohaku",
+          "title": "绯块",
+          "dominance": 2,
+          "rarity_weight": 30,
+          "render": {
+            "patches": [
+              {
+                "s0": 1,
+                "s1": 2,
+                "color": "#e0562a",
+                "pw": 0.6
+              },
+              {
+                "s0": 6,
+                "s1": 7,
+                "color": "#e34f24",
+                "pw": 0.46
+              }
+            ]
+          }
+        },
+        {
+          "id": "pat_sanke",
+          "title": "三色块",
+          "dominance": 3,
+          "rarity_weight": 8,
+          "render": {
+            "patches": [
+              {
+                "s0": 2,
+                "s1": 3,
+                "color": "#dc4a20",
+                "pw": 0.58
+              },
+              {
+                "s0": 4,
+                "s1": 5,
+                "color": "#2a241c",
+                "pw": 0.28
+              },
+              {
+                "s0": 7,
+                "s1": 8,
+                "color": "#2a241c",
+                "pw": 0.22
+              }
+            ]
+          }
+        },
+        {
+          "id": "pat_kumonryu",
+          "title": "墨纹",
+          "dominance": 4,
+          "rarity_weight": 6,
+          "render": {
+            "patches": [
+              {
+                "s0": 2,
+                "s1": 3,
+                "color": "#1e1e22",
+                "pw": 0.5
+              },
+              {
+                "s0": 6,
+                "s1": 8,
+                "color": "#23232a",
+                "pw": 0.44
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "distribution",
+      "title": "斑纹分布",
+      "category": "color",
+      "mutation_domain": "color",
+      "mutation_rate": 0.05,
+      "score_weight": 1.2,
+      "wild_type": "dist_full",
+      "alleles": [
+        {
+          "id": "dist_full",
+          "title": "满披",
+          "dominance": 1,
+          "rarity_weight": 100,
+          "render": {}
+        },
+        {
+          "id": "dist_spot",
+          "title": "点斑",
+          "dominance": 2,
+          "rarity_weight": 30,
+          "render": {
+            "scatter": true
+          }
+        },
+        {
+          "id": "dist_tancho",
+          "title": "丹顶",
+          "dominance": 3,
+          "rarity_weight": 8,
+          "render": {
+            "head_spot": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "tail_fin",
+      "title": "尾鳍",
+      "category": "morph",
+      "mutation_domain": "morph",
+      "mutation_rate": 0.05,
+      "score_weight": 1.0,
+      "wild_type": "tail_std",
+      "alleles": [
+        {
+          "id": "tail_std",
+          "title": "普通尾",
+          "dominance": 1,
+          "rarity_weight": 100,
+          "render": {}
+        },
+        {
+          "id": "tail_long",
+          "title": "长尾",
+          "dominance": 2,
+          "rarity_weight": 30,
+          "render": {
+            "shape": {
+              "tailFin": 1.45
+            }
+          }
+        },
+        {
+          "id": "tail_twins",
+          "title": "双尾",
+          "dominance": 3,
+          "rarity_weight": 6,
+          "render": {
+            "shape": {
+              "twins": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "build",
+      "title": "体型",
+      "category": "build",
+      "mutation_domain": "build",
+      "mutation_rate": 0.04,
+      "score_weight": 0.8,
+      "wild_type": "build_std",
+      "alleles": [
+        {
+          "id": "build_std",
+          "title": "标准",
+          "dominance": 1,
+          "rarity_weight": 100,
+          "render": {}
+        },
+        {
+          "id": "build_tall",
+          "title": "高背",
+          "dominance": 2,
+          "rarity_weight": 30,
+          "render": {
+            "shape": {
+              "bodyH": 1.18
+            }
+          }
+        },
+        {
+          "id": "build_giant",
+          "title": "巨型",
+          "dominance": 3,
+          "rarity_weight": 6,
+          "render": {
+            "shape": {
+              "bodyLen": 1.12,
+              "bodyH": 1.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "shell_color",
+      "title": "壳色",
+      "category": "color",
+      "mutation_domain": "color",
+      "mutation_rate": 0.05,
+      "score_weight": 1.0,
+      "wild_type": "shell_wild",
+      "alleles": [
+        {
+          "id": "shell_wild",
+          "title": "苍绿",
+          "dominance": 1,
+          "rarity_weight": 100,
+          "render": {
+            "body": "#6f7d5a"
+          }
+        },
+        {
+          "id": "shell_amber",
+          "title": "琥珀",
+          "dominance": 2,
+          "rarity_weight": 30,
+          "render": {
+            "body": "#b07a2e"
+          }
+        },
+        {
+          "id": "shell_snow",
+          "title": "雪壳",
+          "dominance": 3,
+          "rarity_weight": 8,
+          "render": {
+            "body": "#e8e4d8"
+          }
+        }
+      ]
+    },
+    {
+      "id": "claw_type",
+      "title": "钳型",
+      "category": "morph",
+      "mutation_domain": "morph",
+      "mutation_rate": 0.04,
+      "score_weight": 0.8,
+      "wild_type": "claw_std",
+      "alleles": [
+        {
+          "id": "claw_std",
+          "title": "普通钳",
+          "dominance": 1,
+          "rarity_weight": 100,
+          "render": {}
+        },
+        {
+          "id": "claw_grand",
+          "title": "大钳",
+          "dominance": 2,
+          "rarity_weight": 26,
+          "render": {
+            "shape": {
+              "claw": 1.3
+            }
+          }
+        },
+        {
+          "id": "claw_fan",
+          "title": "扇钳",
+          "dominance": 3,
+          "rarity_weight": 7,
+          "render": {
+            "shape": {
+              "claw": 1.15,
+              "claw_fan": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

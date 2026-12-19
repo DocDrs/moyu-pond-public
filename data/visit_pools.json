@@ -1,0 +1,171 @@
+{
+  "pools": [
+    {
+      "id": "stream_visit",
+      "title": "溪流到访",
+      "pool": [
+        {
+          "species": "koi",
+          "weight": 100,
+          "size_range": [
+            0.1,
+            0.4
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "goldfish",
+          "weight": 40,
+          "size_range": [
+            0.1,
+            0.4
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "tetra",
+          "weight": 35,
+          "size_range": [
+            0.1,
+            0.35
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "crab",
+          "weight": 12,
+          "size_range": [
+            0.15,
+            0.45
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "snail",
+          "weight": 20,
+          "size_range": [
+            0.15,
+            0.45
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "bitterling",
+          "weight": 12,
+          "size_range": [
+            0.1,
+            0.35
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "bitterling",
+          "weight": 4,
+          "size_range": [
+            0.12,
+            0.4
+          ],
+          "gene_weights": {
+            "base_color": {
+              "col_moonlight": 100,
+              "col_wild": 20
+            }
+          },
+          "rarity_tier": "rare"
+        },
+        {
+          "species": "panther_crab",
+          "weight": 4,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "micro_crab",
+          "weight": 3,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "ramshorn_snail",
+          "weight": 8,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "trumpet_snail",
+          "weight": 6,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "cherry_shrimp",
+          "weight": 5,
+          "size_range": [
+            0.15,
+            0.45
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "river_mussel",
+          "weight": 3,
+          "size_range": [
+            0.15,
+            0.45
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        }
+      ]
+    },
+{
+      "id": "sea_visit",
+      "title": "潮水到访",
+      "pool": [
+        {
+          "species": "neon_damselfish",
+          "weight": 100,
+          "size_range": [
+            0.1,
+            0.35
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "butterflyfish",
+          "weight": 12,
+          "size_range": [
+            0.12,
+            0.4
+          ],
+          "gene_weights": {},
+          "rarity_tier": "rare"
+        }
+      ]
+    }
+  ]
+}

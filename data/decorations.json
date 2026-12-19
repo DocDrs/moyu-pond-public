@@ -1,0 +1,189 @@
+{
+  "decorations": [
+	{
+	  "id": "lantern_stone",
+	  "title": "石灯笼",
+	  "zone": "shore",
+	  "buff_tags": [
+        "fishing_luck"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 500
+		},
+		{
+		  "type": "catch"
+		}
+	  ]
+	},
+	{
+	  "id": "water_grass",
+	  "title": "水草丛",
+	  "zone": "water",
+	  "buff_tags": [
+        "water_quality"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 300
+		}
+	  ]
+	},
+	{
+	  "id": "reed_bundle",
+	  "title": "芦苇丛",
+	  "zone": "water",
+	  "buff_tags": [
+        "wild_lure"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 400
+		}
+	  ]
+	},
+	{
+	  "id": "bamboo_fence",
+	  "title": "竹篱笆",
+	  "zone": "shore",
+	  "buff_tags": [
+        "wild_lure"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 600
+		}
+	  ]
+	},
+	{
+	  "id": "rockery",
+	  "title": "假山",
+	  "zone": "shore",
+	  "buff_tags": [
+        "fertility_aura"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 800
+		}
+	  ]
+	},
+	{
+	  "id": "wooden_wharf",
+	  "title": "木质栈桥",
+	  "zone": "shore",
+	  "buff_tags": [
+        "fishing_luck"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 1200
+		}
+	  ]
+	},
+	{
+	  "id": "driftwood",
+	  "title": "沉木",
+	  "zone": "water",
+	  "buff_tags": [
+        "water_quality"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 450
+		}
+	  ]
+	},
+	{
+	  "id": "pebble_beach",
+	  "title": "鹅卵石滩",
+	  "zone": "water",
+	  "buff_tags": [
+        "water_quality"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 350
+		}
+	  ]
+	},
+	{
+	  "id": "spring_stone",
+	  "title": "涌泉石",
+	  "zone": "water",
+	  "buff_tags": [
+        "water_quality"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 1500
+		}
+	  ]
+	},
+	{
+	  "id": "water_fern",
+	  "title": "水蕨丛",
+	  "zone": "water",
+	  "buff_tags": [
+        "fertility_aura"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 700
+		}
+	  ]
+	},
+	{
+	  "id": "lotus",
+	  "title": "睡莲",
+	  "zone": "water",
+	  "buff_tags": [
+        "fertility_aura"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 900
+		}
+	  ]
+	},
+	{
+	  "id": "hornwort",
+	  "title": "狐尾藻",
+	  "zone": "water",
+	  "buff_tags": [
+        "fertility_aura"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 1400
+		}
+	  ]
+	},
+	{
+	  "id": "moss_ball",
+	  "title": "藻球",
+	  "zone": "water",
+	  "buff_tags": [
+        "water_quality"
+	  ],
+	  "sources": [
+		{
+		  "type": "shop",
+		  "price": 500
+		}
+	  ]
+	}
+  ]
+}

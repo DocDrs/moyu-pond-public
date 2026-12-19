@@ -1,0 +1,6 @@
+{
+  "items": [
+    { "id": "koi_roe", "title": "锦鲤卵", "kind": "material" },
+    { "id": "crab_shell", "title": "蟹壳", "kind": "material" }
+  ]
+}

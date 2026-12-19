@@ -1,0 +1,9 @@
+{
+  "traits": {
+    "cleaner": { "title": "清底", "requires_layer": "bottom", "effects": { "waste_decay_mult": 0.5 } },
+    "algaeeater": { "title": "除藻", "requires_layer": "bottom", "effects": {} },
+    "schooling": { "title": "群游", "effects": {} },
+    "shy": { "title": "怕人", "effects": {} },
+    "predator": { "title": "捕食", "requires_layer": "mid", "effects": { "hunt_chance": 0.02 } }
+  }
+}

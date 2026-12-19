@@ -1,0 +1,132 @@
+{
+  "_note": "全局可调数值唯一住处（06）。2026-10-22按用户父母主导遗传、基础亲本选育、少量突变方向调整：基础突变率缩放0.1、营养增益1、每slot上限0.02、整鱼至少一次重抽上限0.12。覆盖此前H7高突变参数，不改既有个体或已确认鱼苗。整体经济与操作时长未冻结。",
+  "junk_ratio_cap": 0.05,
+  "pity": {
+    "groups": {
+      "rare": {
+        "threshold": 30
+      }
+    }
+  },
+  "price": {
+    "seed_ratio": 0.5,
+    "score_curve": {
+      "kind": "power",
+      "baseline_score": 1.0,
+      "baseline_multiplier": 1.0,
+      "scale": 0.02,
+      "exponent": 1.0
+    },
+    "size_factor_lo": 0.6,
+    "size_factor_hi": 1.4,
+    "maturity_gate": 0.5,
+    "combo_bonus_weight": 0.2
+  },
+  "initial": {
+    "gold": 888,
+    "food_units": 10
+  },
+  "digest": {
+    "base": 2.0,
+    "per_individual": 0.1
+  },
+  "water": {
+    "max_shift_per_hour": 0.05,
+    "waste_per_unit": 0.01,
+    "max_shift_per_feed": 0.05,
+    "natural_recover_per_hour": 0.04,
+    "waste_decay_per_hour": 1.0
+  },
+  "growth": {
+    "growth_per_nutrition": 0.02,
+    "quality_mult_lo": 0.6,
+    "starve_floor": 0.05
+  },
+  "offline": {
+    "feed_interval_hours": 4.0
+  },
+  "wild_acclimation": {
+    "sell_unlock_hours": 48.0
+  },
+  "fishing": {
+    "_note": "物种 activity × 野钓时段键的权重偏移（docs/38）。夜行种夜竿加权、昼竿降权；昼行种恒 ×1.0。",
+    "nocturnal_night_mult": 2.0,
+    "nocturnal_day_mult": 0.5
+  },
+  "visit": {
+    "base_rate_per_hour": 0.3,
+    "stay_hours": 24.0,
+    "retain_cost": 50.0
+  },
+  "breeding": {
+    "brood_min": 1,
+    "brood_max": 6,
+    "cooldown_hours": 24.0,
+    "hatch_hours": 24.0,
+    "nutrition_half_life_hours": 24.0,
+    "chroma_gain": 1.0,
+    "direction_gain": 1.0,
+    "fertility_gain": 1.0,
+    "quality_floor": 0.6,
+    "mutation_rate_cap": 0.02,
+    "mutation_rate_scale": 0.1,
+    "offspring_mutation_cap": 0.12
+  },
+  "buff_effects": {
+    "water_quality": {
+      "recover_mult": 1.5
+    },
+    "fishing_luck": {
+      "rare_weight_mult": 1.2
+    },
+    "fertility_aura": {
+      "fertility_mult": 1.1
+    },
+    "wild_lure": {
+      "visit_rate_mult": 2.0
+    }
+  },
+  "breeding_progress": {
+    "_note": "首次组合为三色块+丹顶分布。两项各提供一条单目标座纯合成鱼；累计成功繁殖或养锦鲤经过时间二者择一，无连续登录要求。",
+    "species": "koi",
+    "target": {
+      "pattern": "pat_sanke",
+      "distribution": "dist_tancho"
+    },
+    "stages": [
+      {
+        "id": "sanke",
+        "title": "引入三色纹",
+        "broods": 1,
+        "hours": 72,
+        "genotype": {
+          "base_color": [
+            "col_kohaku",
+            "col_kohaku"
+          ],
+          "pattern": [
+            "pat_sanke",
+            "pat_sanke"
+          ]
+        }
+      },
+      {
+        "id": "tancho",
+        "title": "引入丹顶分布",
+        "broods": 2,
+        "hours": 144,
+        "genotype": {
+          "base_color": [
+            "col_kohaku",
+            "col_kohaku"
+          ],
+          "distribution": [
+            "dist_tancho",
+            "dist_tancho"
+          ]
+        }
+      }
+    ],
+    "first_hatch_credit_hours": 24
+  }
+}

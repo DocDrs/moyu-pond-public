@@ -1,0 +1,1136 @@
+{
+  "_note": "View environment presets only. Mechanics remain owned by pond_types.json; selecting a landscape does not change capacity, fish, water quality or habitats.",
+  "environments": [
+    {
+      "id": "stream",
+      "title": "山间溪流",
+      "bed": "res://assets/pond/ink-v1/bed-v2.png",
+      "shore": "res://assets/pond/ink-v1/stream-shore-v1.png",
+      "shore_pieces": [
+        {
+          "region": [
+            0,
+            0,
+            0.5,
+            1
+          ],
+          "anchor": [
+            0,
+            1
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0,
+            0.5,
+            1
+          ],
+          "anchor": [
+            1,
+            0
+          ]
+        }
+      ],
+      "drift_strength": 0.0007,
+      "veil_strength": 0.1,
+      "reflection_strength": 0.14,
+      "wind_direction": [
+        1.38,
+        1.0
+      ],
+      "wind_speed": 12.0,
+      "current_speed": 3.0,
+      "bed_assets": {
+        "tint": [
+          0.6,
+          0.77,
+          0.69
+        ],
+        "base": "res://assets/pond/ink-v1/stream-bed-base-v3.png",
+        "channel_strength": 0.48,
+        "extra_module_source": "stream_extra",
+        "theme_module_chance": 0.55,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.3,
+        "shore_material": "stone",
+        "edge_module_source": "edge_fragments"
+      },
+      "shore_mask": "res://assets/pond/ink-v1/stream-shore-v1.png",
+      "shore_variants": [
+        {
+          "shore": "res://assets/pond/ink-v1/stream-habitat-v1.png",
+          "shore_mask": "res://assets/pond/ink-v1/stream-habitat-v1.png",
+          "atlas": true,
+          "shore_pieces": [
+            {
+              "region": [
+                0.0,
+                0,
+                0.25,
+                0.24880382775119617
+              ],
+              "anchor": [
+                0,
+                0
+              ],
+              "dimensions": [
+                430,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.25,
+                0,
+                0.25,
+                0.24880382775119617
+              ],
+              "anchor": [
+                1,
+                0
+              ],
+              "dimensions": [
+                465,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.5,
+                0,
+                0.25,
+                0.24880382775119617
+              ],
+              "anchor": [
+                0,
+                1
+              ],
+              "dimensions": [
+                430,
+                295
+              ]
+            },
+            {
+              "region": [
+                0.75,
+                0,
+                0.25,
+                0.24880382775119617
+              ],
+              "anchor": [
+                1,
+                1
+              ],
+              "dimensions": [
+                465,
+                295
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "title": "庭院池塘",
+      "bed": "res://assets/pond/ink-v1/garden-bed-v1.png",
+      "shore": "res://assets/pond/ink-v1/garden-shore-v1.png",
+      "shore_pieces": [
+        {
+          "region": [
+            0,
+            0,
+            0.5,
+            0.4
+          ],
+          "anchor": [
+            0,
+            0
+          ]
+        },
+        {
+          "region": [
+            0,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "anchor": [
+            0,
+            1
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0,
+            0.5,
+            0.6
+          ],
+          "anchor": [
+            1,
+            0
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0.6,
+            0.5,
+            0.4
+          ],
+          "anchor": [
+            1,
+            1
+          ]
+        }
+      ],
+      "drift_strength": 0.0003,
+      "veil_strength": 0.12,
+      "reflection_strength": 0.17,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 9.0,
+      "current_speed": 0.5,
+      "bed_assets": {
+        "tint": [
+          0.73,
+          0.86,
+          0.78
+        ],
+        "base": "res://assets/pond/ink-v1/garden-bed-base-v3.png",
+        "channel_strength": 0.1,
+        "extra_module_source": "garden_extra",
+        "theme_module_chance": 0.55,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.3,
+        "shore_material": "stone",
+        "edge_module_source": "edge_fragments"
+      },
+      "shore_mask": "res://assets/pond/ink-v1/garden-shore-v1.png",
+      "shore_variants": [
+        {
+          "shore": "res://assets/pond/ink-v1/garden-habitat-v1.png",
+          "shore_mask": "res://assets/pond/ink-v1/garden-habitat-v1.png",
+          "atlas": true,
+          "shore_pieces": [
+            {
+              "region": [
+                0.0,
+                0,
+                0.25,
+                0.26395534290271133
+              ],
+              "anchor": [
+                0,
+                0
+              ],
+              "dimensions": [
+                430,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.25,
+                0,
+                0.25,
+                0.26395534290271133
+              ],
+              "anchor": [
+                1,
+                0
+              ],
+              "dimensions": [
+                465,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.5,
+                0,
+                0.25,
+                0.26395534290271133
+              ],
+              "anchor": [
+                0,
+                1
+              ],
+              "dimensions": [
+                430,
+                295
+              ]
+            },
+            {
+              "region": [
+                0.75,
+                0,
+                0.25,
+                0.26395534290271133
+              ],
+              "anchor": [
+                1,
+                1
+              ],
+              "dimensions": [
+                465,
+                295
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reed",
+      "title": "芦苇浅塘",
+      "bed": "res://assets/pond/ink-v1/garden-bed-v1.png",
+      "shore": "res://assets/pond/ink-v1/reed-shore-ground-v3.png",
+      "shore_pieces": [
+        {
+          "region": [
+            0,
+            0,
+            0.5,
+            0.4
+          ],
+          "anchor": [
+            0,
+            0
+          ]
+        },
+        {
+          "region": [
+            0,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "anchor": [
+            0,
+            1
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0,
+            0.5,
+            0.6
+          ],
+          "anchor": [
+            1,
+            0
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0.6,
+            0.5,
+            0.4
+          ],
+          "anchor": [
+            1,
+            1
+          ]
+        }
+      ],
+      "drift_strength": 0.0003,
+      "veil_strength": 0.14,
+      "reflection_strength": 0.12,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 7,
+      "current_speed": 0.25,
+      "bed_assets": {
+        "tint": [
+          0.77,
+          0.82,
+          0.59
+        ],
+        "base": "res://assets/pond/ink-v1/garden-bed-base-v3.png",
+        "channel_strength": 0.03,
+        "corner_strength": 0.1,
+        "module_source": "garden",
+        "bank_stone_chance": 0.08,
+        "cover_chance": 0.95,
+        "wood_chance": 0.85,
+        "extra_module_source": "reed_extra",
+        "theme_module_chance": 0.75,
+        "margin_density": 0.92,
+        "bed_density": 0.55,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.2,
+        "shore_material": "sediment",
+        "edge_module_source": "edge_fragments",
+        "silt_strength": 0.82,
+        "habitat_cell": [
+          280,
+          240
+        ],
+        "organic_theme_chance": 0.9,
+        "bank_base_depth": 26.0,
+        "bank_cluster_depth": 145.0
+      },
+      "shore_mask": "res://assets/pond/ink-v1/reed-shore-ground-v3.png",
+      "shore_variants": [
+        {
+          "shore": "res://assets/pond/ink-v1/reed-corners-ground-v3.png",
+          "shore_mask": "res://assets/pond/ink-v1/reed-corners-ground-v3.png",
+          "atlas": true,
+          "shore_pieces": [
+            {
+              "region": [
+                0.0,
+                0,
+                0.25,
+                0.2934609250398724
+              ],
+              "anchor": [
+                0,
+                0
+              ],
+              "dimensions": [
+                430,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.25,
+                0,
+                0.25,
+                0.2934609250398724
+              ],
+              "anchor": [
+                1,
+                0
+              ],
+              "dimensions": [
+                465,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.5,
+                0,
+                0.25,
+                0.2934609250398724
+              ],
+              "anchor": [
+                0,
+                1
+              ],
+              "dimensions": [
+                430,
+                295
+              ]
+            },
+            {
+              "region": [
+                0.75,
+                0,
+                0.25,
+                0.2934609250398724
+              ],
+              "anchor": [
+                1,
+                1
+              ],
+              "dimensions": [
+                465,
+                295
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rock",
+      "title": "山石清潭",
+      "bed": "res://assets/pond/ink-v1/bed-v2.png",
+      "shore": "res://assets/pond/ink-v1/rock-shore-v1.png",
+      "shore_pieces": [
+        {
+          "region": [
+            0,
+            0,
+            0.5,
+            0.4
+          ],
+          "anchor": [
+            0,
+            0
+          ]
+        },
+        {
+          "region": [
+            0,
+            0.4,
+            0.5,
+            0.6
+          ],
+          "anchor": [
+            0,
+            1
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0,
+            0.5,
+            0.6
+          ],
+          "anchor": [
+            1,
+            0
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0.6,
+            0.5,
+            0.4
+          ],
+          "anchor": [
+            1,
+            1
+          ]
+        }
+      ],
+      "drift_strength": 0.0003,
+      "veil_strength": 0.08,
+      "reflection_strength": 0.2,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 10,
+      "current_speed": 1.1,
+      "bed_assets": {
+        "tint": [
+          0.59,
+          0.76,
+          0.8
+        ],
+        "base": "res://assets/pond/ink-v1/stream-bed-base-v3.png",
+        "channel_strength": 0.28,
+        "corner_strength": 0.85,
+        "module_source": "stream",
+        "bank_stone_chance": 0.95,
+        "cover_chance": 0.3,
+        "wood_chance": 0.12,
+        "extra_module_source": "rock_extra",
+        "theme_module_chance": 0.55,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.3,
+        "shore_material": "stone",
+        "edge_module_source": "edge_fragments"
+      },
+      "shore_mask": "res://assets/pond/ink-v1/rock-shore-v1.png",
+      "shore_variants": [
+        {
+          "shore": "res://assets/pond/ink-v1/rock-habitat-v1.png",
+          "shore_mask": "res://assets/pond/ink-v1/rock-habitat-v1.png",
+          "atlas": true,
+          "shore_pieces": [
+            {
+              "region": [
+                0.0,
+                0,
+                0.25,
+                0.2503987240829346
+              ],
+              "anchor": [
+                0,
+                0
+              ],
+              "dimensions": [
+                430,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.25,
+                0,
+                0.25,
+                0.2503987240829346
+              ],
+              "anchor": [
+                1,
+                0
+              ],
+              "dimensions": [
+                465,
+                275
+              ]
+            },
+            {
+              "region": [
+                0.5,
+                0,
+                0.25,
+                0.2503987240829346
+              ],
+              "anchor": [
+                0,
+                1
+              ],
+              "dimensions": [
+                430,
+                295
+              ]
+            },
+            {
+              "region": [
+                0.75,
+                0,
+                0.25,
+                0.2503987240829346
+              ],
+              "anchor": [
+                1,
+                1
+              ],
+              "dimensions": [
+                465,
+                295
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lotus",
+      "title": "荷塘",
+      "bed": "res://assets/pond/ink-v1/garden-bed-v1.png",
+      "shore": "res://assets/pond/ink-v1/garden-habitat-v1.png",
+      "shore_pieces": [
+        {
+          "region": [
+            0.0,
+            0,
+            0.25,
+            0.26395534290271133
+          ],
+          "anchor": [
+            0,
+            0
+          ],
+          "dimensions": [
+            430,
+            275
+          ]
+        },
+        {
+          "region": [
+            0.25,
+            0,
+            0.25,
+            0.26395534290271133
+          ],
+          "anchor": [
+            1,
+            0
+          ],
+          "dimensions": [
+            465,
+            275
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0,
+            0.25,
+            0.26395534290271133
+          ],
+          "anchor": [
+            0,
+            1
+          ],
+          "dimensions": [
+            430,
+            295
+          ]
+        },
+        {
+          "region": [
+            0.75,
+            0,
+            0.25,
+            0.26395534290271133
+          ],
+          "anchor": [
+            1,
+            1
+          ],
+          "dimensions": [
+            465,
+            295
+          ]
+        }
+      ],
+      "drift_strength": 0.0003,
+      "veil_strength": 0.12,
+      "reflection_strength": 0.17,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 7,
+      "current_speed": 0.12,
+      "bed_assets": {
+        "tint": [
+          0.75,
+          0.85,
+          0.68
+        ],
+        "base": "res://assets/pond/ink-v1/garden-bed-base-v3.png",
+        "channel_strength": 0.1,
+        "corner_strength": 0.2,
+        "module_source": "garden",
+        "bank_stone_chance": 0.3,
+        "cover_chance": 0.95,
+        "wood_chance": 0.3,
+        "extra_module_source": "lotus_extra",
+        "theme_module_chance": 0.55,
+        "margin_density": 0.92,
+        "bed_density": 0.6,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.3,
+        "shore_material": "sediment",
+        "edge_module_source": "edge_fragments"
+      },
+      "shore_mask": "res://assets/pond/ink-v1/garden-habitat-v1.png",
+      "atlas": true
+    },
+    {
+      "id": "bamboo",
+      "title": "竹影塘",
+      "bed": "res://assets/pond/ink-v1/garden-bed-v1.png",
+      "shore": "res://assets/pond/ink-v1/bamboo-habitat-v1.png",
+      "shore_pieces": [
+        {
+          "region": [
+            0.0,
+            0,
+            0.25,
+            0.2527910685805423
+          ],
+          "anchor": [
+            0,
+            0
+          ],
+          "dimensions": [
+            430,
+            275
+          ]
+        },
+        {
+          "region": [
+            0.25,
+            0,
+            0.25,
+            0.2527910685805423
+          ],
+          "anchor": [
+            1,
+            0
+          ],
+          "dimensions": [
+            465,
+            275
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0,
+            0.25,
+            0.2527910685805423
+          ],
+          "anchor": [
+            0,
+            1
+          ],
+          "dimensions": [
+            430,
+            295
+          ]
+        },
+        {
+          "region": [
+            0.75,
+            0,
+            0.25,
+            0.2527910685805423
+          ],
+          "anchor": [
+            1,
+            1
+          ],
+          "dimensions": [
+            465,
+            295
+          ]
+        }
+      ],
+      "drift_strength": 0.0003,
+      "veil_strength": 0.12,
+      "reflection_strength": 0.17,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 7,
+      "current_speed": 0.35,
+      "bed_assets": {
+        "tint": [
+          0.63,
+          0.8,
+          0.73
+        ],
+        "base": "res://assets/pond/ink-v1/garden-bed-base-v3.png",
+        "channel_strength": 0.1,
+        "corner_strength": 0.2,
+        "module_source": "garden",
+        "bank_stone_chance": 0.3,
+        "cover_chance": 0.95,
+        "wood_chance": 0.3,
+        "extra_module_source": "bamboo_extra",
+        "theme_module_chance": 0.55,
+        "margin_density": 0.92,
+        "bed_density": 0.6,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.3,
+        "shore_material": "wood",
+        "edge_module_source": "edge_fragments"
+      },
+      "shore_mask": "res://assets/pond/ink-v1/bamboo-habitat-v1.png",
+      "atlas": true
+    },
+    {
+      "id": "autumn",
+      "title": "秋叶塘",
+      "bed": "res://assets/pond/ink-v1/garden-bed-v1.png",
+      "shore": "res://assets/pond/ink-v1/autumn-habitat-v1.png",
+      "shore_pieces": [
+        {
+          "region": [
+            0.0,
+            0,
+            0.25,
+            0.2567783094098884
+          ],
+          "anchor": [
+            0,
+            0
+          ],
+          "dimensions": [
+            430,
+            275
+          ]
+        },
+        {
+          "region": [
+            0.25,
+            0,
+            0.25,
+            0.2567783094098884
+          ],
+          "anchor": [
+            1,
+            0
+          ],
+          "dimensions": [
+            465,
+            275
+          ]
+        },
+        {
+          "region": [
+            0.5,
+            0,
+            0.25,
+            0.2567783094098884
+          ],
+          "anchor": [
+            0,
+            1
+          ],
+          "dimensions": [
+            430,
+            295
+          ]
+        },
+        {
+          "region": [
+            0.75,
+            0,
+            0.25,
+            0.2567783094098884
+          ],
+          "anchor": [
+            1,
+            1
+          ],
+          "dimensions": [
+            465,
+            295
+          ]
+        }
+      ],
+      "drift_strength": 0.0003,
+      "veil_strength": 0.12,
+      "reflection_strength": 0.17,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 7,
+      "current_speed": 0.45,
+      "bed_assets": {
+        "tint": [
+          0.85,
+          0.77,
+          0.62
+        ],
+        "base": "res://assets/pond/ink-v1/garden-bed-base-v3.png",
+        "channel_strength": 0.1,
+        "corner_strength": 0.2,
+        "module_source": "garden",
+        "bank_stone_chance": 0.3,
+        "cover_chance": 0.95,
+        "wood_chance": 0.3,
+        "extra_module_source": "autumn_extra",
+        "theme_module_chance": 0.55,
+        "margin_density": 0.92,
+        "bed_density": 0.6,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.3,
+        "shore_material": "leaf_litter",
+        "edge_module_source": "edge_fragments"
+      },
+      "shore_mask": "res://assets/pond/ink-v1/autumn-habitat-v1.png",
+      "atlas": true
+    },
+    {
+      "id": "mud",
+      "title": "泥底土塘",
+      "bed": "res://assets/pond/ink-v1/mud-bed-v1.png",
+      "shore": "res://assets/pond/ink-v1/mud-shore-v1.png",
+      "shore_mask": "res://assets/pond/ink-v1/mud-shore-v1.png",
+      "atlas": true,
+      "shore_pieces": [
+        {
+          "region": [
+            0.0215311004784689,
+            0.024720893141945772,
+            0.46172248803827753,
+            0.46331738437001596
+          ],
+          "anchor": [
+            0,
+            0
+          ],
+          "dimensions": [
+            320,
+            240
+          ]
+        },
+        {
+          "region": [
+            0.5247208931419458,
+            0.02631578947368421,
+            0.46172248803827753,
+            0.46172248803827753
+          ],
+          "anchor": [
+            1,
+            0
+          ],
+          "dimensions": [
+            320,
+            240
+          ]
+        },
+        {
+          "region": [
+            0.02073365231259968,
+            0.5031897926634769,
+            0.4728867623604466,
+            0.45933014354066987
+          ],
+          "anchor": [
+            0,
+            1
+          ],
+          "dimensions": [
+            320,
+            240
+          ]
+        },
+        {
+          "region": [
+            0.5215311004784688,
+            0.511164274322169,
+            0.46570972886762363,
+            0.4609250398724083
+          ],
+          "anchor": [
+            1,
+            1
+          ],
+          "dimensions": [
+            320,
+            240
+          ]
+        }
+      ],
+      "drift_strength": 0.00025,
+      "veil_strength": 0.2,
+      "veil_color": "#343b22",
+      "murky_color": "#70613d",
+      "bed_grade_strength": 0.18,
+      "reflection_strength": 0.1,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 7,
+      "current_speed": 0.3,
+      "bed_assets": {
+        "tint": [
+          0.86,
+          0.86,
+          0.75
+        ],
+        "base": "res://assets/pond/ink-v1/mud-bed-v1.png",
+        "module_source": "mud",
+        "channel_strength": 0.04,
+        "corner_strength": 0,
+        "theme_module_chance": 0.88,
+        "shared_module_source": "shared",
+        "shared_module_chance": 0.12,
+        "edge_module_source": "edge_fragments",
+        "shore_material": "sediment"
+      }
+    },
+    {
+      "id": "sea",
+      "title": "浅海潮池",
+      "bed": "res://assets/pond/ink-v1/sea-bed-v1.png",
+      "shore": "res://assets/pond/ink-v1/sea-shore-v1.png",
+      "shore_mask": "res://assets/pond/ink-v1/sea-shore-v1.png",
+      "atlas": true,
+      "shore_pieces": [
+        {
+          "region": [
+            0.01594896331738437,
+            0.01036682615629984,
+            0.4880382775119617,
+            0.47607655502392343
+          ],
+          "anchor": [
+            0,
+            0
+          ],
+          "dimensions": [
+            390,
+            290
+          ]
+        },
+        {
+          "region": [
+            0.5318979266347688,
+            0.025518341307814992,
+            0.4569377990430622,
+            0.47208931419457734
+          ],
+          "anchor": [
+            1,
+            0
+          ],
+          "dimensions": [
+            390,
+            290
+          ]
+        },
+        {
+          "region": [
+            0.013556618819776715,
+            0.5135566188197768,
+            0.474481658692185,
+            0.46172248803827753
+          ],
+          "anchor": [
+            0,
+            1
+          ],
+          "dimensions": [
+            390,
+            290
+          ]
+        },
+        {
+          "region": [
+            0.5223285486443381,
+            0.5263157894736842,
+            0.4665071770334928,
+            0.45374800637958534
+          ],
+          "anchor": [
+            1,
+            1
+          ],
+          "dimensions": [
+            390,
+            290
+          ]
+        }
+      ],
+      "drift_strength": 0.0005,
+      "veil_strength": 0.25,
+      "veil_color": "#126b78",
+      "murky_color": "#687b62",
+      "bed_grade_strength": 0.38,
+      "reflection_strength": 0.17,
+      "wind_direction": [
+        0.85,
+        0.5
+      ],
+      "wind_speed": 10,
+      "current_speed": 1.1,
+      "bed_assets": {
+        "tint": [
+          0.82,
+          0.94,
+          0.96
+        ],
+        "base": "res://assets/pond/ink-v1/sea-bed-v1.png",
+        "module_source": "sea",
+        "channel_strength": 0.08,
+        "corner_strength": 0,
+        "theme_module_chance": 0.88,
+        "shared_module_source": "marine_shared",
+        "shared_module_chance": 0.12,
+        "edge_module_source": "marine_edges",
+        "shore_material": "stone"
+      }
+    }
+  ]
+}

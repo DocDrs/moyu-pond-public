@@ -1,0 +1,285 @@
+{
+  "spots": [
+    {
+      "id": "willow_creek",
+      "title": "柳溪",
+      "habitats": [
+        "garden_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "ambience": "willow_morning",
+      "pool": [
+        {
+          "species": "koi",
+          "weight": 100,
+          "size_range": [
+            0.3,
+            0.7
+          ],
+          "gene_weights": {
+            "base_color": {
+              "col_wild": 100
+            }
+          },
+          "rarity_tier": "common"
+        },
+        {
+          "species": "koi",
+          "weight": 5,
+          "size_range": [
+            0.2,
+            0.6
+          ],
+          "gene_weights": {
+            "tail_fin": {
+              "tail_twins": 8
+            }
+          },
+          "rarity_tier": "rare",
+          "pity_group": "rare",
+          "fight": {
+            "duration": 11.0,
+            "tension_width": 0.26,
+            "phases": [
+              {
+                "span": 0.35,
+                "pull": 1.0,
+                "sweep": 1.0,
+                "zone": 0.35
+              },
+              {
+                "span": 0.35,
+                "pull": 0.7,
+                "sweep": 1.5,
+                "zone": 0.65
+              },
+              {
+                "span": 0.3,
+                "pull": 0.4,
+                "sweep": 0.8,
+                "zone": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "junk": true,
+          "item": "old_boot",
+          "weight": 4
+        },
+        {
+          "junk": true,
+          "item": "lantern_stone",
+          "weight": 1,
+          "decoration": true
+        }
+      ],
+      "time_mod": {
+        "diurnal_bias": 1.2
+      },
+      "weather_mod": {
+        "rain_bias": 1.2
+      }
+    },
+    {
+      "id": "reed_shallows",
+      "title": "芦苇滩",
+      "habitats": [
+        "garden_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "ambience": "reed_dusk",
+      "pool": [
+        {
+          "species": "koi",
+          "weight": 90,
+          "size_range": [
+            0.45,
+            0.9
+          ],
+          "gene_weights": {
+            "build": {
+              "build_std": 100,
+              "build_giant": 6
+            }
+          },
+          "rarity_tier": "common",
+          "fight": {
+            "duration": 12.0,
+            "tension_width": 0.3,
+            "phases": [
+              {
+                "span": 0.4,
+                "pull": 1.2,
+                "sweep": 0.9,
+                "zone": 0.4
+              },
+              {
+                "span": 0.3,
+                "pull": 0.8,
+                "sweep": 1.3,
+                "zone": 0.6
+              },
+              {
+                "span": 0.3,
+                "pull": 0.3,
+                "sweep": 0.7,
+                "zone": 0.45
+              }
+            ]
+          }
+        },
+        {
+          "species": "koi",
+          "weight": 6,
+          "size_range": [
+            0.5,
+            0.85
+          ],
+          "gene_weights": {
+            "base_color": {
+              "col_wild": 100,
+              "col_yamabuki": 10
+            }
+          },
+          "rarity_tier": "rare",
+          "pity_group": "rare"
+        },
+        {
+          "species": "crab",
+          "weight": 8,
+          "size_range": [
+            0.2,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "snail",
+          "weight": 10,
+          "size_range": [
+            0.15,
+            0.45
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "junk": true,
+          "item": "old_boot",
+          "weight": 3
+        },
+        {
+          "junk": true,
+          "item": "lantern_stone",
+          "weight": 1,
+          "decoration": true
+        },
+        {
+          "species": "panther_crab",
+          "weight": 3,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "micro_crab",
+          "weight": 2,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "ramshorn_snail",
+          "weight": 5,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "trumpet_snail",
+          "weight": 4,
+          "size_range": [
+            0.15,
+            0.5
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "cherry_shrimp",
+          "weight": 5,
+          "size_range": [
+            0.15,
+            0.45
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        },
+        {
+          "species": "river_mussel",
+          "weight": 3,
+          "size_range": [
+            0.15,
+            0.45
+          ],
+          "gene_weights": {},
+          "rarity_tier": "common"
+        }
+      ],
+      "time_mod": {
+        "diurnal_bias": 1.1
+      },
+      "weather_mod": {
+        "rain_bias": 1.15
+      }
+    },
+{
+      "id": "tide_pool",
+      "title": "潮汐潭",
+      "habitats": [
+        "sea_pond"
+      ],
+      "unlock": {
+        "type": "shop",
+        "from": "start"
+      },
+      "ambience": "baseline",
+      "pool": [
+        {
+          "species": "shrimpgoby",
+          "weight": 100,
+          "size_range": [
+            0.2,
+            0.55
+          ],
+          "gene_weights": {},
+          "rarity_tier": "rare",
+          "pity_group": "rare"
+        }
+      ],
+      "time_mod": {
+        "diurnal_bias": 1.1
+      },
+      "weather_mod": {
+        "rain_bias": 1.1
+      }
+    }
+  ]
+}

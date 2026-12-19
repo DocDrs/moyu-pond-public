@@ -1,0 +1,15 @@
+{
+  "_note": "纯视觉参数，不参与生态与水质结算。固定粒子容量，低密度天气。",
+  "leaf_capacity": 12,
+  "rain_capacity": 64,
+  "leaf_interval_seconds": 12.0,
+  "leaf_sources": [
+    {"origin": [1130, 65], "target_min": [820, 190], "target_max": [1040, 370]},
+    {"origin": [75, 405], "target_min": [200, 410], "target_max": [430, 550]}
+  ],
+  "modes": [
+    {"id": "clear", "title": "晴天", "rain_per_second": 0.0, "impact_per_second": 0.0},
+    {"id": "drizzle", "title": "小雨", "rain_per_second": 12.0, "impact_per_second": 4.0},
+    {"id": "rain", "title": "雨天", "rain_per_second": 30.0, "impact_per_second": 10.0}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_note": "v0 单鱼养成基线，周期和水质目标尚待确认；不代表完整 H1–H7 标定。",
+  "seed": 20260930,
+  "species_id": "koi",
+  "food_id": "staple",
+  "profiles": [
+    {"id": "passive", "feed_every_hours": 0, "scoops": 0},
+    {"id": "daily", "feed_every_hours": 24, "scoops": 1},
+    {"id": "frequent", "feed_every_hours": 6, "scoops": 1}
+  ]
+}
