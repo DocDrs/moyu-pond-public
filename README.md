@@ -10,4 +10,6 @@ Windows 壁纸模式需要游戏程序旁的 `wallpaper/MoyuWallpaperHost.exe`�
 
 ## 来源与许可
 
+[授权范围](LICENSE)及[适用文件清单](LICENSES/MITNC-SCOPE.txt)列明了采用 [MITNC-1.0](LICENSES/MITNC-1.0.txt) 的自有部分。摸鱼池是源码公开项目，采用自定义许可，不是标准 MIT。未列出的内容不因本声明获得授权。
+
 可复用的上游代码和素材见 [第三方声明](THIRD_PARTY_NOTICES.md)。MIT 仅适用于声明列明的上游代码；CC0 仅适用于声明列明的上游素材，不是对整个仓库的授权。未随仓分发 Touch Fish 的原始壁纸包。

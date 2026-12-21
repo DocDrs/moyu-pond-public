@@ -1,0 +1,8 @@
+Moyu Pond: License scope / 摸鱼池授权范围
+Copyright (c) 2026 DocDrs
+
+本项目版权人仅就 LICENSES/MITNC-SCOPE.txt 逐项列出的文件中，有权授权的自有部分，依据 LICENSES/MITNC-1.0.txt 授予许可。本范围说明与完整许可正文一同阅读。未列出的材料不因本声明获得 MITNC-1.0 授权。
+
+本许可不适用于第三方代码或素材。Touch Fish / Koi Pond 上游代码保留原 MIT 许可；TinyWorlds 螺壳保留其 CC0 授权，详见 THIRD_PARTY_NOTICES.md。混合文件中的上游部分及已授予的许可不受本声明影响。
+
+MITNC-1.0 applies only to the rights holder’s own contributions in the files explicitly listed in LICENSES/MITNC-SCOPE.txt. The full terms are in LICENSES/MITNC-1.0.txt. Nothing here changes the existing terms for third-party material, extends MITNC-1.0 to unlisted material, or revokes permissions previously granted. See THIRD_PARTY_NOTICES.md.
